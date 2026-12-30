@@ -1,36 +1,20 @@
-# :closed_book: eShop
+# Just Looking
 
-### _eShop App React Firebase !!_
+a clothes shop website where one person who is only looking picks up one more bag, and one more It works on phones and computers.
 
-### Link :link: https://https://rak-eshop.netlify.app/
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-## Interface
+## Run it
 
-<img src='img/home.jpg' />
-<img src='img/register.jpg' />
-<img src='img/login.jpg' />
-<img src='img/reset.jpg' />
+Open `index.html` in a browser. There is nothing to install.
 
-## Run Locally
+## Change it
 
-  - Run This command `https://github.com/developer-rak/eshop.git`
-  - You are now in the dev environment and you can play around
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
 
-## ✨ Features
+This is a demo. Orders are not sent anywhere.
 
-  - Home
-  - Contact
-  - Register
-  - Login (with already created account or Google)
-  - Reset (Reset Pass and check your email address for reset link)
-  - LogOut
+## Source
 
-## ⚙️ Tech Stack
-  - HTML5
-  - Sass
-  - React
-  - react-icons
-  - react-redux
-  - react-toastify
-  - Firebase
-  - Netlify
+Based on eShop The page, styles and scripts were rewritten; the images come from the original.
